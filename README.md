@@ -34,3 +34,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+supabase crednitials
+
+NEXT_PUBLIC_SUPABASE_URL=https://isntnrwfcbcxbikigajr.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlzbnRucndmY2JjeGJpa2lnYWpyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ2Mjk5NzMsImV4cCI6MjEwMDIwNTk3M30.diSyu2TZqfYFsRHHGzQQhuH4aIc5FvNNasmRQIENHgg
+SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlzbnRucndmY2JjeGJpa2lnYWpyIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4NDYyOTk3MywiZXhwIjoyMTAwMjA1OTczfQ.P7lTHXIv_S9QM-SVQX6uHLBs7RlfcXKITW5R5gj7Pms
+NEXTAUTH_URL=http://localhost:3000
